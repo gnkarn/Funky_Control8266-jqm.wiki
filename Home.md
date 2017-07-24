@@ -15,6 +15,11 @@ A new video effect was added : a web app hosted on a Heroku server running a Nod
 * The web socket server and client , are not reliable now , so improve connect and disconnect code . 
 * include all the other effects. some effects , are developed on a 16 by 16 matrix and then translated to the custom matrix , change , in order to accept the custom matrix directly 
 * verify sound parameters include microphone include parameters , for speed , and noise adjustment
+* text OPC protocol
+* include effect to connect Gladiator protocol
+* include ArtNET , TPM2NET protocol , for using jinx and P5JS
+
+
 
 based on the work of many good  people , will list them later 
 for learning .
