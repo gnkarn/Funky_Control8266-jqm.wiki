@@ -1,5 +1,18 @@
-Welcome to the Funky_Control8266-jqm wiki!
+# Welcome to the Funky_Control8266-jqm wiki!
 
-on going : linking together fasted effects , apa102 esp8266 and JQM interface .
+apa102 fastled esp8266 and jqm It is a LED matrix 20 x 24 , using APA102 leds , Effects : multiple effects can be selected from a Web App , hosted on the same ESP8266, form any web browser Also parameters and other status info is exchanged using Websockets Async
+
+A new video effect was added : a web app hosted on a Heroku server running a Nodejs server capture a live video from the computer cam , and sends the low resolution frame using websockets . Heroku broadcast each frame to any connected client , The ESP responds to it by transfering the image to the LED matrix , and sending back an ack to Heroku , asking for other frame .
+
+## TODO
+
+1make corrections on video colors adjusting Gamma clean code 
+2delete unused parts improve code comments .
+3Adjust each effect and its parameters send the parameters correct range by effect , to the WEB app, so min and max makes 4sense for each effect change parameters name according to the effect on the Web app ( dynamic HTML) 
+5Replace color picker , correct HSV calculation , see this one [http://www.dematte.at/colorPicker/](http://www.dematte.at/colorPicker/) . 
+5The web socket server and client , are not reliable now , so improve connect and disconnect code . 
+6include all the other effects. some effects , are developed on a 16 by 16 matrix and then translated to the custom matrix , 7change , in order to accept the custom matrix directly 
+8verify sound parameters include microphone include parameters , for speed , and noise adjustment
+
 based on the work of many good  people , will list them later 
 for learning .
