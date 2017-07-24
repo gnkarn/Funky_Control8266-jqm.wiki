@@ -1,6 +1,6 @@
 # Welcome to the Funky_Control8266-jqm wiki!
 
-Branch currently under development : ## **Heroku+p5js+ESP**
+Branch currently under development : # **Heroku+p5js+ESP**
 
 apa102 fastled esp8266 and jqm It is a LED matrix 20 x 24 , using APA102 leds , Effects : multiple effects can be selected from a Web App , hosted on the same ESP8266, form any web browser Also parameters and other status info is exchanged using Websockets Async
 
