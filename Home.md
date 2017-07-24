@@ -7,12 +7,12 @@ A new video effect was added : a web app hosted on a Heroku server running a Nod
 ## TODO
 
 1 make corrections on video colors adjusting Gamma clean code 
-delete unused parts improve code comments .
-Adjust each effect and its parameters send the parameters correct range by effect , to the WEB app, so min and max makes sense for each effect change parameters name according to the effect on the Web app ( dynamic HTML) 
-Replace color picker , correct HSV calculation , see this one [http://www.dematte.at/colorPicker/](http://www.dematte.at/colorPicker/) . 
-The web socket server and client , are not reliable now , so improve connect and disconnect code . 
-include all the other effects. some effects , are developed on a 16 by 16 matrix and then translated to the custom matrix , change , in order to accept the custom matrix directly 
-verify sound parameters include microphone include parameters , for speed , and noise adjustment
+1 delete unused parts improve code comments .
+1 Adjust each effect and its parameters send the parameters correct range by effect , to the WEB app, so min and max makes sense for each effect change parameters name according to the effect on the Web app ( dynamic HTML) 
+1 Replace color picker , correct HSV calculation , see this one [http://www.dematte.at/colorPicker/](http://www.dematte.at/colorPicker/) . 
+1 The web socket server and client , are not reliable now , so improve connect and disconnect code . 
+1 include all the other effects. some effects , are developed on a 16 by 16 matrix and then translated to the custom matrix , change , in order to accept the custom matrix directly 
+1 verify sound parameters include microphone include parameters , for speed , and noise adjustment
 
 based on the work of many good  people , will list them later 
 for learning .
