@@ -18,6 +18,9 @@ A new video effect was added : a web app hosted on a Heroku server running a Nod
 * text OPC protocol
 * include effect to connect Gladiator protocol
 * include ArtNET , TPM2NET protocol , for using jinx and P5JS
+*include text effect
+*include other community effects
+*include effects in families, to select first , family and then its effect
 
 
 
