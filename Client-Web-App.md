@@ -1,1 +1,1 @@
-![web app](Funky_Control8266-jqm/ledApp1.tiff)
+![Web App](Funky_Control8266-jqm/ledApp1.png)
