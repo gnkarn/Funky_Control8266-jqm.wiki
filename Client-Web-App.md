@@ -1,3 +1,1 @@
-include image
-
-![Client Web App](Funky_Control8266-jqm/ledApp1.tiff)
+![client web](Funky_Control8266-jqm/ledApp1.tiff)
